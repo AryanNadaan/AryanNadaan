@@ -77,7 +77,7 @@ I'm interested in opportunities related to:
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/AryanNadaan
-- LinkedIn: *(Add your LinkedIn URL here)*
+- LinkedIn: https://www.linkedin.com/in/aryan-nadaan-b4013a2b2/
 
 ---
 
